@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.WHOOSH">
+
+        <!-- Splash Activity as Main Launcher -->
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WHOOSH">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Profile Activity -->
+        <activity
+            android:name=".ui.ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Auth Activities -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Login Activity -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Register Activity -->
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Schedule List Activity -->
+        <activity
+            android:name=".ui.ScheduleListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH.RedHeader" />
+
+        <!-- Checkout Activity -->
+        <activity
+            android:name=".ui.CheckoutActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH.RedHeader" />
+
+        <!-- Seat Selection Activity -->
+        <activity
+            android:name=".ui.SeatSelectionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH.RedHeader" />
+
+        <!-- Passenger Input Activity -->
+        <activity
+            android:name=".ui.PassengerInputActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH.RedHeader" />
+
+        <activity
+            android:name=".ui.TrainSearchActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Payment Activity -->
+        <activity
+            android:name=".ui.PaymentActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Payment Success Activity -->
+        <activity
+            android:name=".ui.PaymentSuccessActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH" />
+
+        <!-- Ticket List Activity -->
+        <activity
+            android:name=".ui.TicketListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH.RedHeader" />
+
+        <!-- Ticket Detail Activity -->
+        <activity
+            android:name=".ui.TicketDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WHOOSH.RedHeader" />
+    </application>
+
+</manifest>

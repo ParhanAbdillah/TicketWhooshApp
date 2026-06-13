@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WHOOSH" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- Make sure layout is not drawn behind system bars by default -->
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <!-- Theme for red-header screens: dark icons on transparent status bar -->
+    <style name="Theme.WHOOSH.RedHeader" parent="Theme.WHOOSH">
+        <item name="android:statusBarColor">#D32F2F</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

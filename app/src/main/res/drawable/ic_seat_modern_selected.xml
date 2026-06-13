@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Base Shadow / Outer Glow (Soft 3D effect) -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M15,12 C15,8 85,8 85,12 L85,80 C85,88 15,88 15,80 Z" />
+
+    <!-- Backrest Background (Solid Red) -->
+    <path
+        android:fillColor="#D32F2F"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M22,12 C22,8 78,8 78,12 L78,65 C78,69 22,69 22,65 Z" />
+
+    <!-- Cushion Background (Slightly darker red) -->
+    <path
+        android:fillColor="#C62828"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M16,58 C16,54 84,54 84,58 L82,82 C82,87 18,87 18,82 Z" />
+
+    <!-- Left Armrest -->
+    <path
+        android:fillColor="#D32F2F"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2.5"
+        android:pathData="M8,45 C8,41 17,41 17,45 L17,76 C17,80 8,80 8,76 Z" />
+
+    <!-- Right Armrest -->
+    <path
+        android:fillColor="#D32F2F"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2.5"
+        android:pathData="M83,45 C83,41 92,41 92,45 L92,76 C92,80 83,80 83,76 Z" />
+
+</vector>

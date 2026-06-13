@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Base Shadow -->
+    <path
+        android:fillColor="#08000000"
+        android:pathData="M15,12 C15,8 85,8 85,12 L85,80 C85,88 15,88 15,80 Z" />
+
+    <!-- Backrest Background (Light Grey) -->
+    <path
+        android:fillColor="#F0F2F5"
+        android:strokeColor="#D3D6DB"
+        android:strokeWidth="2"
+        android:pathData="M22,12 C22,8 78,8 78,12 L78,65 C78,69 22,69 22,65 Z" />
+
+    <!-- Cushion Background (Slightly darker grey) -->
+    <path
+        android:fillColor="#E1E4E8"
+        android:strokeColor="#D3D6DB"
+        android:strokeWidth="2"
+        android:pathData="M16,58 C16,54 84,54 84,58 L82,82 C82,87 18,87 18,82 Z" />
+
+    <!-- Left Armrest -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:strokeColor="#D3D6DB"
+        android:strokeWidth="2.5"
+        android:pathData="M8,45 C8,41 17,41 17,45 L17,76 C17,80 8,80 8,76 Z" />
+
+    <!-- Right Armrest -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:strokeColor="#D3D6DB"
+        android:strokeWidth="2.5"
+        android:pathData="M83,45 C83,41 92,41 92,45 L92,76 C92,80 83,80 83,76 Z" />
+
+    <!-- Blocked Icon in the center (Circle with diagonal slash) -->
+    <path
+        android:strokeColor="#90A4AE"
+        android:strokeWidth="3.5"
+        android:pathData="M50,29 C41.2,29 34,36.2 34,45 C34,53.8 41.2,61 50,61 C58.8,61 66,53.8 66,45 C66,36.2 58.8,29 50,29 Z" />
+
+    <path
+        android:strokeColor="#90A4AE"
+        android:strokeWidth="3.5"
+        android:pathData="M39,34 L61,56" />
+
+</vector>
